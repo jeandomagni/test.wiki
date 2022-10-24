@@ -1,1 +1,3 @@
-# Solution intent
+# Solution intentA
+# Solution intentB
+# Solution intentC
